@@ -1,0 +1,23 @@
+# API key files - do not commit
+google_places_reviews_poc.py
+
+# Output files
+store_assessments.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
