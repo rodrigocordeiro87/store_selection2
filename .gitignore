@@ -1,3 +1,6 @@
+# Claude memory - local only
+.claude/
+
 # API key files - do not commit
 google_places_reviews_poc.py
 
